@@ -1,0 +1,18 @@
+fastapi
+uvicorn[standard]
+pydantic
+python-multipart
+openai
+python-dotenv
+
+# MongoDB support
+pymongo
+
+# Token counting and analysis
+tiktoken
+
+# LangChain for advanced AI agents
+langchain
+langchain-openai
+langchain-community
+duckduckgo-search
